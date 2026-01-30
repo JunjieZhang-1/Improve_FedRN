@@ -1,0 +1,1500 @@
+Round   0
+train_acc: 16.918000 - train_loss: 2.409615 - test_acc: 21.580000 - test_loss: 2.275927
+
+Round   1
+train_acc: 20.634000 - train_loss: 2.198414 - test_acc: 24.310000 - test_loss: 2.100552
+
+Round   2
+train_acc: 24.658000 - train_loss: 2.116962 - test_acc: 31.500000 - test_loss: 1.960170
+
+Round   3
+train_acc: 25.968000 - train_loss: 2.109481 - test_acc: 32.430000 - test_loss: 1.932644
+
+Round   4
+train_acc: 29.410000 - train_loss: 2.081513 - test_acc: 37.420000 - test_loss: 1.856602
+
+Round   5
+train_acc: 28.270000 - train_loss: 2.045459 - test_acc: 33.600000 - test_loss: 1.858307
+
+Round   6
+train_acc: 32.760000 - train_loss: 1.935934 - test_acc: 40.380000 - test_loss: 1.713142
+
+Round   7
+train_acc: 30.334000 - train_loss: 1.962952 - test_acc: 36.480000 - test_loss: 1.748968
+
+Round   8
+train_acc: 31.316000 - train_loss: 1.952456 - test_acc: 37.770000 - test_loss: 1.734512
+
+Round   9
+train_acc: 37.428000 - train_loss: 1.870514 - test_acc: 48.170000 - test_loss: 1.619992
+
+Round  10
+train_acc: 27.390000 - train_loss: 2.086983 - test_acc: 34.640000 - test_loss: 1.784040
+
+Round  11
+train_acc: 27.916000 - train_loss: 1.965042 - test_acc: 35.670000 - test_loss: 1.686782
+
+Round  12
+train_acc: 22.322000 - train_loss: 2.063686 - test_acc: 26.880000 - test_loss: 1.821111
+
+Round  13
+train_acc: 30.316000 - train_loss: 1.956749 - test_acc: 37.150000 - test_loss: 1.702357
+
+Round  14
+train_acc: 30.364000 - train_loss: 2.009723 - test_acc: 37.700000 - test_loss: 1.782333
+
+Round  15
+train_acc: 33.994000 - train_loss: 1.942296 - test_acc: 43.010000 - test_loss: 1.661964
+
+Round  16
+train_acc: 33.488000 - train_loss: 1.957723 - test_acc: 41.500000 - test_loss: 1.703389
+
+Round  17
+train_acc: 31.842000 - train_loss: 1.935035 - test_acc: 43.020000 - test_loss: 1.639580
+
+Round  18
+train_acc: 38.458000 - train_loss: 1.847456 - test_acc: 48.300000 - test_loss: 1.558878
+
+Round  19
+train_acc: 41.682000 - train_loss: 1.823994 - test_acc: 51.890000 - test_loss: 1.554770
+
+Round  20
+train_acc: 37.916000 - train_loss: 1.860440 - test_acc: 46.560000 - test_loss: 1.608052
+
+Round  21
+train_acc: 40.150000 - train_loss: 1.837120 - test_acc: 50.720000 - test_loss: 1.586069
+
+Round  22
+train_acc: 35.468000 - train_loss: 1.849667 - test_acc: 41.870000 - test_loss: 1.613997
+
+Round  23
+train_acc: 38.662000 - train_loss: 1.848466 - test_acc: 47.190000 - test_loss: 1.593180
+
+Round  24
+train_acc: 39.014000 - train_loss: 1.803591 - test_acc: 48.170000 - test_loss: 1.545925
+
+Round  25
+train_acc: 31.332000 - train_loss: 1.972042 - test_acc: 37.780000 - test_loss: 1.702801
+
+Round  26
+train_acc: 39.610000 - train_loss: 1.808464 - test_acc: 49.240000 - test_loss: 1.527485
+
+Round  27
+train_acc: 42.558000 - train_loss: 1.789007 - test_acc: 52.310000 - test_loss: 1.530584
+
+Round  28
+train_acc: 42.134000 - train_loss: 1.794412 - test_acc: 52.400000 - test_loss: 1.544056
+
+Round  29
+train_acc: 39.620000 - train_loss: 1.831244 - test_acc: 48.530000 - test_loss: 1.564945
+
+Round  30
+train_acc: 39.504000 - train_loss: 1.801004 - test_acc: 47.720000 - test_loss: 1.537906
+
+Round  31
+train_acc: 39.182000 - train_loss: 1.816511 - test_acc: 46.810000 - test_loss: 1.557116
+
+Round  32
+train_acc: 42.136000 - train_loss: 1.795129 - test_acc: 49.870000 - test_loss: 1.548931
+
+Round  33
+train_acc: 37.092000 - train_loss: 1.846824 - test_acc: 44.200000 - test_loss: 1.591090
+
+Round  34
+train_acc: 39.264000 - train_loss: 1.778485 - test_acc: 46.670000 - test_loss: 1.544409
+
+Round  35
+train_acc: 44.312000 - train_loss: 1.756587 - test_acc: 52.850000 - test_loss: 1.518043
+
+Round  36
+train_acc: 41.170000 - train_loss: 1.794929 - test_acc: 48.210000 - test_loss: 1.550890
+
+Round  37
+train_acc: 40.042000 - train_loss: 1.775539 - test_acc: 51.420000 - test_loss: 1.490323
+
+Round  38
+train_acc: 44.322000 - train_loss: 1.759577 - test_acc: 54.120000 - test_loss: 1.516008
+
+Round  39
+train_acc: 47.090000 - train_loss: 1.684144 - test_acc: 56.600000 - test_loss: 1.430312
+
+Round  40
+train_acc: 40.328000 - train_loss: 1.785809 - test_acc: 50.690000 - test_loss: 1.490074
+
+Round  41
+train_acc: 40.562000 - train_loss: 1.824449 - test_acc: 50.990000 - test_loss: 1.522901
+
+Round  42
+train_acc: 49.426000 - train_loss: 1.675253 - test_acc: 59.180000 - test_loss: 1.412962
+
+Round  43
+train_acc: 34.474000 - train_loss: 1.929918 - test_acc: 45.220000 - test_loss: 1.602160
+
+Round  44
+train_acc: 44.244000 - train_loss: 1.743136 - test_acc: 54.270000 - test_loss: 1.470999
+
+Round  45
+train_acc: 41.924000 - train_loss: 1.768866 - test_acc: 51.450000 - test_loss: 1.503448
+
+Round  46
+train_acc: 41.088000 - train_loss: 1.749939 - test_acc: 49.420000 - test_loss: 1.483984
+
+Round  47
+train_acc: 41.016000 - train_loss: 1.806846 - test_acc: 51.230000 - test_loss: 1.517462
+
+Round  48
+train_acc: 42.846000 - train_loss: 1.734266 - test_acc: 53.260000 - test_loss: 1.453726
+
+Round  49
+train_acc: 46.770000 - train_loss: 1.729182 - test_acc: 56.150000 - test_loss: 1.492469
+
+Round  50
+train_acc: 41.524000 - train_loss: 1.834516 - test_acc: 48.880000 - test_loss: 1.468054
+
+Round  51
+train_acc: 35.468000 - train_loss: 2.125118 - test_acc: 44.490000 - test_loss: 1.600267
+
+Round  52
+train_acc: 39.724000 - train_loss: 1.946556 - test_acc: 47.480000 - test_loss: 1.490471
+
+Round  53
+train_acc: 39.528000 - train_loss: 1.929878 - test_acc: 50.090000 - test_loss: 1.338968
+
+Round  54
+train_acc: 39.574000 - train_loss: 2.096241 - test_acc: 50.270000 - test_loss: 1.461952
+
+Round  55
+train_acc: 41.496000 - train_loss: 2.153412 - test_acc: 48.460000 - test_loss: 1.640873
+
+Round  56
+train_acc: 38.702000 - train_loss: 2.342705 - test_acc: 49.130000 - test_loss: 1.656787
+
+Round  57
+train_acc: 44.018000 - train_loss: 2.048503 - test_acc: 56.160000 - test_loss: 1.367067
+
+Round  58
+train_acc: 41.768000 - train_loss: 2.241676 - test_acc: 51.110000 - test_loss: 1.573210
+
+Round  59
+train_acc: 44.034000 - train_loss: 1.959843 - test_acc: 51.610000 - test_loss: 1.371538
+
+Round  60
+train_acc: 45.676000 - train_loss: 2.004711 - test_acc: 56.210000 - test_loss: 1.276266
+
+Round  61
+train_acc: 41.954000 - train_loss: 2.205883 - test_acc: 53.100000 - test_loss: 1.355322
+
+Round  62
+train_acc: 40.956000 - train_loss: 2.153352 - test_acc: 53.570000 - test_loss: 1.308487
+
+Round  63
+train_acc: 38.774000 - train_loss: 2.355729 - test_acc: 47.180000 - test_loss: 1.589844
+
+Round  64
+train_acc: 46.124000 - train_loss: 1.987274 - test_acc: 58.860000 - test_loss: 1.220579
+
+Round  65
+train_acc: 42.970000 - train_loss: 2.231785 - test_acc: 53.100000 - test_loss: 1.473105
+
+Round  66
+train_acc: 44.992000 - train_loss: 2.074595 - test_acc: 55.140000 - test_loss: 1.339411
+
+Round  67
+train_acc: 35.144000 - train_loss: 2.650671 - test_acc: 47.480000 - test_loss: 1.653066
+
+Round  68
+train_acc: 36.350000 - train_loss: 2.434786 - test_acc: 48.890000 - test_loss: 1.449139
+
+Round  69
+train_acc: 38.982000 - train_loss: 2.389970 - test_acc: 51.080000 - test_loss: 1.391284
+
+Round  70
+train_acc: 53.340000 - train_loss: 1.757072 - test_acc: 66.120000 - test_loss: 0.987845
+
+Round  71
+train_acc: 49.588000 - train_loss: 1.999824 - test_acc: 61.380000 - test_loss: 1.184423
+
+Round  72
+train_acc: 46.628000 - train_loss: 2.057873 - test_acc: 59.110000 - test_loss: 1.182098
+
+Round  73
+train_acc: 41.646000 - train_loss: 2.235892 - test_acc: 56.650000 - test_loss: 1.242104
+
+Round  74
+train_acc: 46.792000 - train_loss: 2.298189 - test_acc: 57.740000 - test_loss: 1.422608
+
+Round  75
+train_acc: 42.870000 - train_loss: 2.295725 - test_acc: 50.870000 - test_loss: 1.539476
+
+Round  76
+train_acc: 48.886000 - train_loss: 2.008549 - test_acc: 56.880000 - test_loss: 1.260954
+
+Round  77
+train_acc: 39.748000 - train_loss: 2.445109 - test_acc: 52.840000 - test_loss: 1.445479
+
+Round  78
+train_acc: 40.324000 - train_loss: 2.344002 - test_acc: 47.160000 - test_loss: 1.597675
+
+Round  79
+train_acc: 46.766000 - train_loss: 2.092104 - test_acc: 61.170000 - test_loss: 1.125008
+
+Round  80
+train_acc: 47.104000 - train_loss: 2.162518 - test_acc: 59.640000 - test_loss: 1.223003
+
+Round  81
+train_acc: 47.702000 - train_loss: 2.196498 - test_acc: 58.050000 - test_loss: 1.280693
+
+Round  82
+train_acc: 50.590000 - train_loss: 1.987917 - test_acc: 60.380000 - test_loss: 1.174828
+
+Round  83
+train_acc: 47.090000 - train_loss: 2.169829 - test_acc: 59.200000 - test_loss: 1.205852
+
+Round  84
+train_acc: 51.790000 - train_loss: 1.957956 - test_acc: 64.550000 - test_loss: 1.018841
+
+Round  85
+train_acc: 51.470000 - train_loss: 1.998722 - test_acc: 61.690000 - test_loss: 1.159962
+
+Round  86
+train_acc: 49.964000 - train_loss: 2.072360 - test_acc: 59.860000 - test_loss: 1.167524
+
+Round  87
+train_acc: 49.216000 - train_loss: 2.039060 - test_acc: 61.290000 - test_loss: 1.114183
+
+Round  88
+train_acc: 53.726000 - train_loss: 1.899061 - test_acc: 67.170000 - test_loss: 0.936988
+
+Round  89
+train_acc: 50.970000 - train_loss: 2.020550 - test_acc: 63.310000 - test_loss: 1.049395
+
+Round  90
+train_acc: 48.372000 - train_loss: 2.170194 - test_acc: 60.060000 - test_loss: 1.219685
+
+Round  91
+train_acc: 52.312000 - train_loss: 1.963873 - test_acc: 65.160000 - test_loss: 1.036974
+
+Round  92
+train_acc: 47.008000 - train_loss: 2.215030 - test_acc: 54.450000 - test_loss: 1.382019
+
+Round  93
+train_acc: 52.030000 - train_loss: 2.038865 - test_acc: 62.350000 - test_loss: 1.171993
+
+Round  94
+train_acc: 49.270000 - train_loss: 2.172366 - test_acc: 60.800000 - test_loss: 1.240811
+
+Round  95
+train_acc: 48.998000 - train_loss: 2.214740 - test_acc: 60.200000 - test_loss: 1.244985
+
+Round  96
+train_acc: 50.922000 - train_loss: 2.071103 - test_acc: 63.400000 - test_loss: 1.096276
+
+Round  97
+train_acc: 46.582000 - train_loss: 2.279981 - test_acc: 58.760000 - test_loss: 1.268158
+
+Round  98
+train_acc: 47.188000 - train_loss: 2.231168 - test_acc: 57.040000 - test_loss: 1.292202
+
+Round  99
+train_acc: 50.932000 - train_loss: 2.072708 - test_acc: 64.160000 - test_loss: 1.054959
+
+Round 100
+train_acc: 48.196000 - train_loss: 2.199986 - test_acc: 59.650000 - test_loss: 1.223883
+
+Round 101
+train_acc: 51.906000 - train_loss: 2.076054 - test_acc: 62.420000 - test_loss: 1.118302
+
+Round 102
+train_acc: 49.868000 - train_loss: 2.208534 - test_acc: 62.670000 - test_loss: 1.192319
+
+Round 103
+train_acc: 52.572000 - train_loss: 2.053778 - test_acc: 65.310000 - test_loss: 1.040896
+
+Round 104
+train_acc: 48.844000 - train_loss: 2.318426 - test_acc: 60.050000 - test_loss: 1.318708
+
+Round 105
+train_acc: 47.666000 - train_loss: 2.346804 - test_acc: 58.790000 - test_loss: 1.307200
+
+Round 106
+train_acc: 39.356000 - train_loss: 2.871252 - test_acc: 51.030000 - test_loss: 1.719511
+
+Round 107
+train_acc: 45.248000 - train_loss: 2.448082 - test_acc: 50.420000 - test_loss: 1.660993
+
+Round 108
+train_acc: 44.412000 - train_loss: 2.602211 - test_acc: 54.300000 - test_loss: 1.588912
+
+Round 109
+train_acc: 44.584000 - train_loss: 2.472591 - test_acc: 50.830000 - test_loss: 1.661786
+
+Round 110
+train_acc: 46.394000 - train_loss: 2.409879 - test_acc: 56.820000 - test_loss: 1.398489
+
+Round 111
+train_acc: 48.750000 - train_loss: 2.282728 - test_acc: 60.460000 - test_loss: 1.221865
+
+Round 112
+train_acc: 52.398000 - train_loss: 2.080313 - test_acc: 64.480000 - test_loss: 1.032729
+
+Round 113
+train_acc: 53.840000 - train_loss: 2.086164 - test_acc: 63.470000 - test_loss: 1.115601
+
+Round 114
+train_acc: 46.882000 - train_loss: 2.411745 - test_acc: 60.800000 - test_loss: 1.210984
+
+Round 115
+train_acc: 48.570000 - train_loss: 2.313877 - test_acc: 60.970000 - test_loss: 1.195114
+
+Round 116
+train_acc: 47.868000 - train_loss: 2.427933 - test_acc: 56.410000 - test_loss: 1.503559
+
+Round 117
+train_acc: 53.228000 - train_loss: 2.111233 - test_acc: 63.820000 - test_loss: 1.080268
+
+Round 118
+train_acc: 50.908000 - train_loss: 2.239205 - test_acc: 64.690000 - test_loss: 1.130975
+
+Round 119
+train_acc: 51.318000 - train_loss: 2.168504 - test_acc: 62.330000 - test_loss: 1.131044
+
+Round 120
+train_acc: 53.094000 - train_loss: 2.114079 - test_acc: 64.970000 - test_loss: 1.109081
+
+Round 121
+train_acc: 52.046000 - train_loss: 2.115112 - test_acc: 62.580000 - test_loss: 1.104323
+
+Round 122
+train_acc: 53.212000 - train_loss: 2.122898 - test_acc: 61.030000 - test_loss: 1.183570
+
+Round 123
+train_acc: 45.960000 - train_loss: 2.442088 - test_acc: 59.040000 - test_loss: 1.262810
+
+Round 124
+train_acc: 50.706000 - train_loss: 2.203947 - test_acc: 61.140000 - test_loss: 1.190939
+
+Round 125
+train_acc: 54.098000 - train_loss: 2.065647 - test_acc: 67.300000 - test_loss: 0.950912
+
+Round 126
+train_acc: 50.436000 - train_loss: 2.319040 - test_acc: 61.450000 - test_loss: 1.220987
+
+Round 127
+train_acc: 46.428000 - train_loss: 2.552274 - test_acc: 56.930000 - test_loss: 1.393701
+
+Round 128
+train_acc: 57.498000 - train_loss: 2.003635 - test_acc: 68.190000 - test_loss: 0.963641
+
+Round 129
+train_acc: 46.850000 - train_loss: 2.596030 - test_acc: 59.060000 - test_loss: 1.431448
+
+Round 130
+train_acc: 49.262000 - train_loss: 2.356526 - test_acc: 60.890000 - test_loss: 1.228739
+
+Round 131
+train_acc: 48.600000 - train_loss: 2.411065 - test_acc: 58.740000 - test_loss: 1.269143
+
+Round 132
+train_acc: 50.626000 - train_loss: 2.277188 - test_acc: 62.590000 - test_loss: 1.109185
+
+Round 133
+train_acc: 48.934000 - train_loss: 2.329775 - test_acc: 54.530000 - test_loss: 1.417934
+
+Round 134
+train_acc: 48.932000 - train_loss: 2.337002 - test_acc: 62.860000 - test_loss: 1.076510
+
+Round 135
+train_acc: 56.076000 - train_loss: 2.075241 - test_acc: 67.870000 - test_loss: 0.943608
+
+Round 136
+train_acc: 57.766000 - train_loss: 2.013723 - test_acc: 69.890000 - test_loss: 0.896181
+
+Round 137
+train_acc: 55.264000 - train_loss: 2.110633 - test_acc: 64.210000 - test_loss: 1.087175
+
+Round 138
+train_acc: 55.400000 - train_loss: 2.147884 - test_acc: 67.140000 - test_loss: 1.057651
+
+Round 139
+train_acc: 47.732000 - train_loss: 2.508464 - test_acc: 59.590000 - test_loss: 1.263183
+
+Round 140
+train_acc: 48.798000 - train_loss: 2.469604 - test_acc: 60.700000 - test_loss: 1.235321
+
+Round 141
+train_acc: 54.806000 - train_loss: 2.112814 - test_acc: 67.360000 - test_loss: 1.000679
+
+Round 142
+train_acc: 53.008000 - train_loss: 2.206135 - test_acc: 66.510000 - test_loss: 0.998594
+
+Round 143
+train_acc: 53.062000 - train_loss: 2.217670 - test_acc: 64.340000 - test_loss: 1.062649
+
+Round 144
+train_acc: 51.266000 - train_loss: 2.264114 - test_acc: 65.100000 - test_loss: 1.010590
+
+Round 145
+train_acc: 54.100000 - train_loss: 2.222973 - test_acc: 63.470000 - test_loss: 1.189113
+
+Round 146
+train_acc: 47.490000 - train_loss: 2.460964 - test_acc: 57.590000 - test_loss: 1.435400
+
+Round 147
+train_acc: 49.894000 - train_loss: 2.346061 - test_acc: 63.280000 - test_loss: 1.097459
+
+Round 148
+train_acc: 53.494000 - train_loss: 2.192878 - test_acc: 66.270000 - test_loss: 1.013252
+
+Round 149
+train_acc: 50.598000 - train_loss: 2.277178 - test_acc: 63.580000 - test_loss: 1.123849
+
+Round 150
+train_acc: 55.124000 - train_loss: 2.149073 - test_acc: 69.270000 - test_loss: 0.918734
+
+Round 151
+train_acc: 50.150000 - train_loss: 2.411409 - test_acc: 61.140000 - test_loss: 1.244831
+
+Round 152
+train_acc: 52.182000 - train_loss: 2.296199 - test_acc: 65.670000 - test_loss: 1.030326
+
+Round 153
+train_acc: 58.552000 - train_loss: 2.011279 - test_acc: 71.480000 - test_loss: 0.825875
+
+Round 154
+train_acc: 50.210000 - train_loss: 2.387904 - test_acc: 62.210000 - test_loss: 1.216706
+
+Round 155
+train_acc: 54.508000 - train_loss: 2.155508 - test_acc: 65.810000 - test_loss: 1.032076
+
+Round 156
+train_acc: 43.378000 - train_loss: 2.765493 - test_acc: 54.450000 - test_loss: 1.554691
+
+Round 157
+train_acc: 45.334000 - train_loss: 2.596009 - test_acc: 57.480000 - test_loss: 1.317816
+
+Round 158
+train_acc: 54.104000 - train_loss: 2.168792 - test_acc: 66.010000 - test_loss: 1.008237
+
+Round 159
+train_acc: 52.554000 - train_loss: 2.250024 - test_acc: 64.200000 - test_loss: 1.105871
+
+Round 160
+train_acc: 55.556000 - train_loss: 2.127651 - test_acc: 66.580000 - test_loss: 1.033622
+
+Round 161
+train_acc: 50.740000 - train_loss: 2.347267 - test_acc: 59.440000 - test_loss: 1.271493
+
+Round 162
+train_acc: 51.954000 - train_loss: 2.344336 - test_acc: 63.680000 - test_loss: 1.192217
+
+Round 163
+train_acc: 54.642000 - train_loss: 2.217890 - test_acc: 64.140000 - test_loss: 1.136487
+
+Round 164
+train_acc: 46.970000 - train_loss: 2.592144 - test_acc: 57.530000 - test_loss: 1.411953
+
+Round 165
+train_acc: 54.304000 - train_loss: 2.245615 - test_acc: 65.390000 - test_loss: 1.056788
+
+Round 166
+train_acc: 56.252000 - train_loss: 2.110361 - test_acc: 66.990000 - test_loss: 1.000644
+
+Round 167
+train_acc: 51.654000 - train_loss: 2.332668 - test_acc: 62.260000 - test_loss: 1.165856
+
+Round 168
+train_acc: 56.786000 - train_loss: 2.113243 - test_acc: 70.570000 - test_loss: 0.861950
+
+Round 169
+train_acc: 56.376000 - train_loss: 2.149736 - test_acc: 68.000000 - test_loss: 1.002393
+
+Round 170
+train_acc: 50.922000 - train_loss: 2.439969 - test_acc: 63.840000 - test_loss: 1.172845
+
+Round 171
+train_acc: 53.224000 - train_loss: 2.331176 - test_acc: 63.880000 - test_loss: 1.198260
+
+Round 172
+train_acc: 54.790000 - train_loss: 2.194453 - test_acc: 63.480000 - test_loss: 1.165065
+
+Round 173
+train_acc: 56.638000 - train_loss: 2.123480 - test_acc: 67.230000 - test_loss: 1.023879
+
+Round 174
+train_acc: 57.322000 - train_loss: 2.093666 - test_acc: 69.020000 - test_loss: 0.917672
+
+Round 175
+train_acc: 54.014000 - train_loss: 2.240344 - test_acc: 65.430000 - test_loss: 1.090804
+
+Round 176
+train_acc: 47.642000 - train_loss: 2.541100 - test_acc: 56.060000 - test_loss: 1.446156
+
+Round 177
+train_acc: 52.844000 - train_loss: 2.280176 - test_acc: 60.660000 - test_loss: 1.225731
+
+Round 178
+train_acc: 57.484000 - train_loss: 2.106188 - test_acc: 67.870000 - test_loss: 1.030959
+
+Round 179
+train_acc: 52.126000 - train_loss: 2.348800 - test_acc: 61.690000 - test_loss: 1.242711
+
+Round 180
+train_acc: 57.840000 - train_loss: 2.096659 - test_acc: 69.810000 - test_loss: 0.920841
+
+Round 181
+train_acc: 51.978000 - train_loss: 2.360407 - test_acc: 63.290000 - test_loss: 1.146630
+
+Round 182
+train_acc: 52.854000 - train_loss: 2.316385 - test_acc: 66.330000 - test_loss: 0.995431
+
+Round 183
+train_acc: 53.794000 - train_loss: 2.224341 - test_acc: 62.770000 - test_loss: 1.143095
+
+Round 184
+train_acc: 57.474000 - train_loss: 2.138753 - test_acc: 71.600000 - test_loss: 0.840719
+
+Round 185
+train_acc: 55.320000 - train_loss: 2.307662 - test_acc: 66.620000 - test_loss: 1.026460
+
+Round 186
+train_acc: 55.190000 - train_loss: 2.222804 - test_acc: 64.790000 - test_loss: 1.098204
+
+Round 187
+train_acc: 56.156000 - train_loss: 2.200336 - test_acc: 65.310000 - test_loss: 1.071372
+
+Round 188
+train_acc: 57.052000 - train_loss: 2.171750 - test_acc: 67.590000 - test_loss: 0.984743
+
+Round 189
+train_acc: 54.132000 - train_loss: 2.316272 - test_acc: 64.060000 - test_loss: 1.153370
+
+Round 190
+train_acc: 56.398000 - train_loss: 2.220593 - test_acc: 66.410000 - test_loss: 1.038142
+
+Round 191
+train_acc: 53.434000 - train_loss: 2.360600 - test_acc: 66.300000 - test_loss: 1.083981
+
+Round 192
+train_acc: 56.432000 - train_loss: 2.207678 - test_acc: 67.570000 - test_loss: 0.993119
+
+Round 193
+train_acc: 56.094000 - train_loss: 2.261479 - test_acc: 67.960000 - test_loss: 1.007540
+
+Round 194
+train_acc: 54.742000 - train_loss: 2.287491 - test_acc: 66.170000 - test_loss: 1.023909
+
+Round 195
+train_acc: 41.866000 - train_loss: 3.031927 - test_acc: 51.560000 - test_loss: 1.726122
+
+Round 196
+train_acc: 47.190000 - train_loss: 2.592649 - test_acc: 55.720000 - test_loss: 1.423152
+
+Round 197
+train_acc: 56.200000 - train_loss: 2.209397 - test_acc: 69.430000 - test_loss: 0.918096
+
+Round 198
+train_acc: 53.960000 - train_loss: 2.387309 - test_acc: 66.220000 - test_loss: 1.125695
+
+Round 199
+train_acc: 53.832000 - train_loss: 2.310987 - test_acc: 61.660000 - test_loss: 1.225382
+
+Round 200
+train_acc: 58.780000 - train_loss: 2.087927 - test_acc: 71.630000 - test_loss: 0.825657
+
+Round 201
+train_acc: 48.328000 - train_loss: 2.508917 - test_acc: 60.640000 - test_loss: 1.233534
+
+Round 202
+train_acc: 50.648000 - train_loss: 2.566734 - test_acc: 60.690000 - test_loss: 1.371462
+
+Round 203
+train_acc: 56.200000 - train_loss: 2.160093 - test_acc: 66.720000 - test_loss: 1.002054
+
+Round 204
+train_acc: 51.856000 - train_loss: 2.445242 - test_acc: 63.670000 - test_loss: 1.158956
+
+Round 205
+train_acc: 58.474000 - train_loss: 2.059412 - test_acc: 71.240000 - test_loss: 0.858515
+
+Round 206
+train_acc: 56.012000 - train_loss: 2.284612 - test_acc: 67.840000 - test_loss: 1.033325
+
+Round 207
+train_acc: 55.600000 - train_loss: 2.271270 - test_acc: 67.800000 - test_loss: 0.980182
+
+Round 208
+train_acc: 48.790000 - train_loss: 2.582408 - test_acc: 60.600000 - test_loss: 1.227315
+
+Round 209
+train_acc: 56.538000 - train_loss: 2.194229 - test_acc: 68.250000 - test_loss: 0.951735
+
+Round 210
+train_acc: 56.288000 - train_loss: 2.252078 - test_acc: 68.360000 - test_loss: 0.981467
+
+Round 211
+train_acc: 42.728000 - train_loss: 3.286263 - test_acc: 53.400000 - test_loss: 1.829929
+
+Round 212
+train_acc: 53.752000 - train_loss: 2.315504 - test_acc: 59.380000 - test_loss: 1.323259
+
+Round 213
+train_acc: 56.000000 - train_loss: 2.192197 - test_acc: 64.550000 - test_loss: 1.140351
+
+Round 214
+train_acc: 49.362000 - train_loss: 2.509695 - test_acc: 60.450000 - test_loss: 1.203783
+
+Round 215
+train_acc: 55.532000 - train_loss: 2.293990 - test_acc: 66.900000 - test_loss: 1.053804
+
+Round 216
+train_acc: 55.302000 - train_loss: 2.298123 - test_acc: 64.060000 - test_loss: 1.178945
+
+Round 217
+train_acc: 54.658000 - train_loss: 2.365743 - test_acc: 65.890000 - test_loss: 1.056899
+
+Round 218
+train_acc: 57.054000 - train_loss: 2.237349 - test_acc: 68.190000 - test_loss: 1.018490
+
+Round 219
+train_acc: 58.340000 - train_loss: 2.178254 - test_acc: 66.680000 - test_loss: 1.045821
+
+Round 220
+train_acc: 57.122000 - train_loss: 2.201356 - test_acc: 68.760000 - test_loss: 0.939747
+
+Round 221
+train_acc: 51.016000 - train_loss: 2.526954 - test_acc: 60.860000 - test_loss: 1.233590
+
+Round 222
+train_acc: 59.080000 - train_loss: 2.137601 - test_acc: 71.270000 - test_loss: 0.851497
+
+Round 223
+train_acc: 53.304000 - train_loss: 2.456357 - test_acc: 62.560000 - test_loss: 1.255790
+
+Round 224
+train_acc: 58.238000 - train_loss: 2.246244 - test_acc: 68.770000 - test_loss: 1.006201
+
+Round 225
+train_acc: 60.414000 - train_loss: 2.147500 - test_acc: 72.360000 - test_loss: 0.823465
+
+Round 226
+train_acc: 42.510000 - train_loss: 3.078907 - test_acc: 57.030000 - test_loss: 1.454856
+
+Round 227
+train_acc: 50.000000 - train_loss: 2.544678 - test_acc: 61.740000 - test_loss: 1.192947
+
+Round 228
+train_acc: 51.812000 - train_loss: 2.504696 - test_acc: 65.110000 - test_loss: 1.080566
+
+Round 229
+train_acc: 57.460000 - train_loss: 2.228203 - test_acc: 67.550000 - test_loss: 0.977100
+
+Round 230
+train_acc: 56.848000 - train_loss: 2.248814 - test_acc: 67.900000 - test_loss: 0.970362
+
+Round 231
+train_acc: 54.336000 - train_loss: 2.368380 - test_acc: 64.380000 - test_loss: 1.155997
+
+Round 232
+train_acc: 60.434000 - train_loss: 2.076296 - test_acc: 70.000000 - test_loss: 0.908444
+
+Round 233
+train_acc: 56.480000 - train_loss: 2.280651 - test_acc: 66.630000 - test_loss: 1.066246
+
+Round 234
+train_acc: 49.482000 - train_loss: 2.617313 - test_acc: 60.730000 - test_loss: 1.233009
+
+Round 235
+train_acc: 57.958000 - train_loss: 2.245208 - test_acc: 68.900000 - test_loss: 0.982299
+
+Round 236
+train_acc: 57.578000 - train_loss: 2.197978 - test_acc: 67.810000 - test_loss: 1.009246
+
+Round 237
+train_acc: 54.344000 - train_loss: 2.329647 - test_acc: 68.400000 - test_loss: 0.978004
+
+Round 238
+train_acc: 53.762000 - train_loss: 2.320582 - test_acc: 64.640000 - test_loss: 1.086341
+
+Round 239
+train_acc: 46.070000 - train_loss: 2.784016 - test_acc: 57.840000 - test_loss: 1.363471
+
+Round 240
+train_acc: 54.556000 - train_loss: 2.377379 - test_acc: 61.630000 - test_loss: 1.243366
+
+Round 241
+train_acc: 59.294000 - train_loss: 2.165642 - test_acc: 71.650000 - test_loss: 0.883663
+
+Round 242
+train_acc: 57.614000 - train_loss: 2.303331 - test_acc: 68.440000 - test_loss: 1.048128
+
+Round 243
+train_acc: 59.808000 - train_loss: 2.169944 - test_acc: 71.180000 - test_loss: 0.902491
+
+Round 244
+train_acc: 52.508000 - train_loss: 2.476314 - test_acc: 62.460000 - test_loss: 1.255646
+
+Round 245
+train_acc: 54.602000 - train_loss: 2.424647 - test_acc: 66.480000 - test_loss: 1.132612
+
+Round 246
+train_acc: 48.390000 - train_loss: 2.498776 - test_acc: 56.800000 - test_loss: 1.441111
+
+Round 247
+train_acc: 59.548000 - train_loss: 2.107338 - test_acc: 71.250000 - test_loss: 0.879015
+
+Round 248
+train_acc: 55.508000 - train_loss: 2.348023 - test_acc: 66.490000 - test_loss: 1.106007
+
+Round 249
+train_acc: 48.356000 - train_loss: 2.638591 - test_acc: 58.250000 - test_loss: 1.389920
+
+Round 250
+train_acc: 47.082000 - train_loss: 2.841783 - test_acc: 55.320000 - test_loss: 1.555436
+
+Round 251
+train_acc: 56.758000 - train_loss: 2.216662 - test_acc: 66.250000 - test_loss: 1.043773
+
+Round 252
+train_acc: 58.036000 - train_loss: 2.192704 - test_acc: 66.530000 - test_loss: 1.041447
+
+Round 253
+train_acc: 47.302000 - train_loss: 2.675823 - test_acc: 53.590000 - test_loss: 1.608530
+
+Round 254
+train_acc: 47.572000 - train_loss: 2.645612 - test_acc: 61.110000 - test_loss: 1.279480
+
+Round 255
+train_acc: 48.430000 - train_loss: 2.616464 - test_acc: 54.200000 - test_loss: 1.564287
+
+Round 256
+train_acc: 59.300000 - train_loss: 2.167113 - test_acc: 69.850000 - test_loss: 0.947997
+
+Round 257
+train_acc: 54.370000 - train_loss: 2.401213 - test_acc: 66.740000 - test_loss: 1.013652
+
+Round 258
+train_acc: 57.274000 - train_loss: 2.287890 - test_acc: 68.410000 - test_loss: 0.969908
+
+Round 259
+train_acc: 50.760000 - train_loss: 2.537995 - test_acc: 64.800000 - test_loss: 1.098554
+
+Round 260
+train_acc: 53.302000 - train_loss: 2.473526 - test_acc: 67.720000 - test_loss: 1.011914
+
+Round 261
+train_acc: 52.948000 - train_loss: 2.624314 - test_acc: 64.140000 - test_loss: 1.233826
+
+Round 262
+train_acc: 56.050000 - train_loss: 2.383132 - test_acc: 68.940000 - test_loss: 0.998802
+
+Round 263
+train_acc: 59.626000 - train_loss: 2.172173 - test_acc: 69.660000 - test_loss: 0.933640
+
+Round 264
+train_acc: 53.562000 - train_loss: 2.496345 - test_acc: 63.770000 - test_loss: 1.238087
+
+Round 265
+train_acc: 58.806000 - train_loss: 2.210291 - test_acc: 68.810000 - test_loss: 0.976700
+
+Round 266
+train_acc: 58.710000 - train_loss: 2.251324 - test_acc: 69.270000 - test_loss: 1.014919
+
+Round 267
+train_acc: 58.690000 - train_loss: 2.205394 - test_acc: 70.120000 - test_loss: 0.901494
+
+Round 268
+train_acc: 59.222000 - train_loss: 2.209767 - test_acc: 68.680000 - test_loss: 0.975469
+
+Round 269
+train_acc: 58.454000 - train_loss: 2.216508 - test_acc: 71.070000 - test_loss: 0.855970
+
+Round 270
+train_acc: 56.272000 - train_loss: 2.352566 - test_acc: 67.080000 - test_loss: 1.038223
+
+Round 271
+train_acc: 60.110000 - train_loss: 2.174815 - test_acc: 71.550000 - test_loss: 0.883610
+
+Round 272
+train_acc: 58.704000 - train_loss: 2.244251 - test_acc: 71.140000 - test_loss: 0.881461
+
+Round 273
+train_acc: 58.228000 - train_loss: 2.264707 - test_acc: 70.140000 - test_loss: 0.918258
+
+Round 274
+train_acc: 52.956000 - train_loss: 2.502434 - test_acc: 64.180000 - test_loss: 1.138976
+
+Round 275
+train_acc: 55.864000 - train_loss: 2.425260 - test_acc: 67.790000 - test_loss: 1.060193
+
+Round 276
+train_acc: 54.080000 - train_loss: 2.508980 - test_acc: 65.420000 - test_loss: 1.114571
+
+Round 277
+train_acc: 56.222000 - train_loss: 2.346963 - test_acc: 66.270000 - test_loss: 1.015702
+
+Round 278
+train_acc: 56.608000 - train_loss: 2.334054 - test_acc: 68.960000 - test_loss: 0.978132
+
+Round 279
+train_acc: 58.858000 - train_loss: 2.258368 - test_acc: 70.520000 - test_loss: 0.926908
+
+Round 280
+train_acc: 56.848000 - train_loss: 2.337938 - test_acc: 66.900000 - test_loss: 1.014479
+
+Round 281
+train_acc: 54.432000 - train_loss: 2.415215 - test_acc: 62.050000 - test_loss: 1.227953
+
+Round 282
+train_acc: 61.176000 - train_loss: 2.170582 - test_acc: 71.220000 - test_loss: 0.901194
+
+Round 283
+train_acc: 40.632000 - train_loss: 2.933414 - test_acc: 50.240000 - test_loss: 1.840747
+
+Round 284
+train_acc: 54.454000 - train_loss: 2.407107 - test_acc: 65.900000 - test_loss: 1.155924
+
+Round 285
+train_acc: 60.124000 - train_loss: 2.169468 - test_acc: 71.890000 - test_loss: 0.889561
+
+Round 286
+train_acc: 57.916000 - train_loss: 2.365651 - test_acc: 66.880000 - test_loss: 1.133093
+
+Round 287
+train_acc: 54.354000 - train_loss: 2.463965 - test_acc: 65.080000 - test_loss: 1.103568
+
+Round 288
+train_acc: 56.650000 - train_loss: 2.331703 - test_acc: 66.600000 - test_loss: 1.048473
+
+Round 289
+train_acc: 52.656000 - train_loss: 2.488770 - test_acc: 63.190000 - test_loss: 1.156182
+
+Round 290
+train_acc: 55.768000 - train_loss: 2.358340 - test_acc: 69.010000 - test_loss: 0.970004
+
+Round 291
+train_acc: 55.094000 - train_loss: 2.415258 - test_acc: 63.960000 - test_loss: 1.172363
+
+Round 292
+train_acc: 52.876000 - train_loss: 2.484734 - test_acc: 59.820000 - test_loss: 1.313277
+
+Round 293
+train_acc: 58.500000 - train_loss: 2.218816 - test_acc: 71.440000 - test_loss: 0.889996
+
+Round 294
+train_acc: 52.598000 - train_loss: 2.593368 - test_acc: 61.800000 - test_loss: 1.366732
+
+Round 295
+train_acc: 53.626000 - train_loss: 2.531634 - test_acc: 68.980000 - test_loss: 0.968327
+
+Round 296
+train_acc: 56.088000 - train_loss: 2.371341 - test_acc: 68.360000 - test_loss: 0.973832
+
+Round 297
+train_acc: 46.366000 - train_loss: 2.862900 - test_acc: 56.190000 - test_loss: 1.515456
+
+Round 298
+train_acc: 50.670000 - train_loss: 2.637991 - test_acc: 62.920000 - test_loss: 1.150500
+
+Round 299
+train_acc: 55.626000 - train_loss: 2.408228 - test_acc: 68.870000 - test_loss: 0.997039
+
+Round 300
+train_acc: 56.410000 - train_loss: 2.336113 - test_acc: 66.650000 - test_loss: 1.021928
+
+Round 301
+train_acc: 57.914000 - train_loss: 2.307162 - test_acc: 68.320000 - test_loss: 0.982831
+
+Round 302
+train_acc: 50.608000 - train_loss: 2.601938 - test_acc: 61.700000 - test_loss: 1.272937
+
+Round 303
+train_acc: 58.678000 - train_loss: 2.258257 - test_acc: 68.510000 - test_loss: 0.998400
+
+Round 304
+train_acc: 55.078000 - train_loss: 2.522456 - test_acc: 65.110000 - test_loss: 1.232147
+
+Round 305
+train_acc: 53.996000 - train_loss: 2.479761 - test_acc: 67.910000 - test_loss: 1.033275
+
+Round 306
+train_acc: 52.546000 - train_loss: 2.619059 - test_acc: 65.320000 - test_loss: 1.102619
+
+Round 307
+train_acc: 50.308000 - train_loss: 2.684519 - test_acc: 61.610000 - test_loss: 1.212049
+
+Round 308
+train_acc: 55.652000 - train_loss: 2.373688 - test_acc: 69.300000 - test_loss: 0.953273
+
+Round 309
+train_acc: 60.056000 - train_loss: 2.237795 - test_acc: 71.520000 - test_loss: 0.883673
+
+Round 310
+train_acc: 55.438000 - train_loss: 2.379803 - test_acc: 69.590000 - test_loss: 0.939132
+
+Round 311
+train_acc: 52.418000 - train_loss: 2.568449 - test_acc: 63.720000 - test_loss: 1.144959
+
+Round 312
+train_acc: 56.700000 - train_loss: 2.319981 - test_acc: 71.610000 - test_loss: 0.857816
+
+Round 313
+train_acc: 58.604000 - train_loss: 2.261402 - test_acc: 70.950000 - test_loss: 0.892423
+
+Round 314
+train_acc: 61.744000 - train_loss: 2.184417 - test_acc: 71.440000 - test_loss: 0.924065
+
+Round 315
+train_acc: 56.314000 - train_loss: 2.347250 - test_acc: 66.000000 - test_loss: 1.035192
+
+Round 316
+train_acc: 59.488000 - train_loss: 2.305893 - test_acc: 69.620000 - test_loss: 1.007838
+
+Round 317
+train_acc: 51.350000 - train_loss: 2.707276 - test_acc: 60.220000 - test_loss: 1.452621
+
+Round 318
+train_acc: 60.214000 - train_loss: 2.189000 - test_acc: 72.940000 - test_loss: 0.823246
+
+Round 319
+train_acc: 57.716000 - train_loss: 2.410862 - test_acc: 67.740000 - test_loss: 1.122521
+
+Round 320
+train_acc: 60.362000 - train_loss: 2.218386 - test_acc: 71.030000 - test_loss: 0.919896
+
+Round 321
+train_acc: 56.042000 - train_loss: 2.422175 - test_acc: 64.770000 - test_loss: 1.104969
+
+Round 322
+train_acc: 53.570000 - train_loss: 2.621498 - test_acc: 63.650000 - test_loss: 1.312904
+
+Round 323
+train_acc: 56.852000 - train_loss: 2.324970 - test_acc: 65.150000 - test_loss: 1.103657
+
+Round 324
+train_acc: 56.800000 - train_loss: 2.355870 - test_acc: 68.930000 - test_loss: 0.999132
+
+Round 325
+train_acc: 52.228000 - train_loss: 2.572168 - test_acc: 66.080000 - test_loss: 1.076168
+
+Round 326
+train_acc: 56.048000 - train_loss: 2.373092 - test_acc: 71.560000 - test_loss: 0.889172
+
+Round 327
+train_acc: 57.408000 - train_loss: 2.349541 - test_acc: 70.170000 - test_loss: 0.913192
+
+Round 328
+train_acc: 59.196000 - train_loss: 2.314479 - test_acc: 70.090000 - test_loss: 0.937492
+
+Round 329
+train_acc: 49.898000 - train_loss: 2.688664 - test_acc: 58.190000 - test_loss: 1.435081
+
+Round 330
+train_acc: 54.300000 - train_loss: 2.511634 - test_acc: 63.570000 - test_loss: 1.187987
+
+Round 331
+train_acc: 52.386000 - train_loss: 2.600362 - test_acc: 59.910000 - test_loss: 1.364036
+
+Round 332
+train_acc: 57.544000 - train_loss: 2.376655 - test_acc: 67.080000 - test_loss: 1.074070
+
+Round 333
+train_acc: 57.170000 - train_loss: 2.363359 - test_acc: 69.030000 - test_loss: 0.970238
+
+Round 334
+train_acc: 52.614000 - train_loss: 2.591253 - test_acc: 64.360000 - test_loss: 1.191563
+
+Round 335
+train_acc: 56.666000 - train_loss: 2.356866 - test_acc: 65.100000 - test_loss: 1.134254
+
+Round 336
+train_acc: 54.058000 - train_loss: 2.621272 - test_acc: 64.760000 - test_loss: 1.271820
+
+Round 337
+train_acc: 52.666000 - train_loss: 2.574445 - test_acc: 67.420000 - test_loss: 0.982783
+
+Round 338
+train_acc: 52.800000 - train_loss: 2.561327 - test_acc: 67.610000 - test_loss: 1.039031
+
+Round 339
+train_acc: 54.994000 - train_loss: 2.493997 - test_acc: 68.550000 - test_loss: 1.026054
+
+Round 340
+train_acc: 50.380000 - train_loss: 2.675435 - test_acc: 61.980000 - test_loss: 1.211972
+
+Round 341
+train_acc: 56.966000 - train_loss: 2.361321 - test_acc: 66.450000 - test_loss: 1.103697
+
+Round 342
+train_acc: 58.840000 - train_loss: 2.290326 - test_acc: 71.430000 - test_loss: 0.882443
+
+Round 343
+train_acc: 55.828000 - train_loss: 2.434282 - test_acc: 65.770000 - test_loss: 1.063609
+
+Round 344
+train_acc: 44.224000 - train_loss: 2.960820 - test_acc: 54.020000 - test_loss: 1.544807
+
+Round 345
+train_acc: 58.620000 - train_loss: 2.316702 - test_acc: 67.800000 - test_loss: 1.059291
+
+Round 346
+train_acc: 58.052000 - train_loss: 2.325378 - test_acc: 68.440000 - test_loss: 0.988852
+
+Round 347
+train_acc: 53.048000 - train_loss: 2.638426 - test_acc: 62.480000 - test_loss: 1.252998
+
+Round 348
+train_acc: 56.886000 - train_loss: 2.413348 - test_acc: 68.850000 - test_loss: 1.020801
+
+Round 349
+train_acc: 59.554000 - train_loss: 2.267743 - test_acc: 68.900000 - test_loss: 0.976398
+
+Round 350
+train_acc: 52.522000 - train_loss: 2.664927 - test_acc: 65.040000 - test_loss: 1.135567
+
+Round 351
+train_acc: 55.150000 - train_loss: 2.464774 - test_acc: 65.390000 - test_loss: 1.070466
+
+Round 352
+train_acc: 57.048000 - train_loss: 2.352328 - test_acc: 65.990000 - test_loss: 1.096711
+
+Round 353
+train_acc: 56.296000 - train_loss: 2.371386 - test_acc: 67.510000 - test_loss: 1.002302
+
+Round 354
+train_acc: 50.946000 - train_loss: 2.664966 - test_acc: 59.850000 - test_loss: 1.331158
+
+Round 355
+train_acc: 54.382000 - train_loss: 2.485577 - test_acc: 64.250000 - test_loss: 1.197387
+
+Round 356
+train_acc: 59.494000 - train_loss: 2.269069 - test_acc: 69.800000 - test_loss: 0.955304
+
+Round 357
+train_acc: 61.920000 - train_loss: 2.184069 - test_acc: 74.000000 - test_loss: 0.779573
+
+Round 358
+train_acc: 59.454000 - train_loss: 2.312968 - test_acc: 67.700000 - test_loss: 1.040359
+
+Round 359
+train_acc: 57.092000 - train_loss: 2.411880 - test_acc: 67.240000 - test_loss: 1.042647
+
+Round 360
+train_acc: 57.612000 - train_loss: 2.388377 - test_acc: 72.690000 - test_loss: 0.811772
+
+Round 361
+train_acc: 59.448000 - train_loss: 2.349332 - test_acc: 71.240000 - test_loss: 0.896618
+
+Round 362
+train_acc: 54.660000 - train_loss: 2.581869 - test_acc: 67.300000 - test_loss: 1.078741
+
+Round 363
+train_acc: 59.578000 - train_loss: 2.326040 - test_acc: 72.150000 - test_loss: 0.872615
+
+Round 364
+train_acc: 58.692000 - train_loss: 2.345289 - test_acc: 70.400000 - test_loss: 0.905166
+
+Round 365
+train_acc: 58.108000 - train_loss: 2.341299 - test_acc: 68.200000 - test_loss: 1.000122
+
+Round 366
+train_acc: 57.612000 - train_loss: 2.439270 - test_acc: 68.900000 - test_loss: 1.052142
+
+Round 367
+train_acc: 60.702000 - train_loss: 2.257220 - test_acc: 70.630000 - test_loss: 0.901997
+
+Round 368
+train_acc: 62.492000 - train_loss: 2.200250 - test_acc: 73.360000 - test_loss: 0.837326
+
+Round 369
+train_acc: 60.620000 - train_loss: 2.295262 - test_acc: 70.460000 - test_loss: 0.907653
+
+Round 370
+train_acc: 61.790000 - train_loss: 2.260717 - test_acc: 69.760000 - test_loss: 0.976087
+
+Round 371
+train_acc: 55.994000 - train_loss: 2.470155 - test_acc: 62.640000 - test_loss: 1.256125
+
+Round 372
+train_acc: 57.626000 - train_loss: 2.504751 - test_acc: 68.090000 - test_loss: 1.116108
+
+Round 373
+train_acc: 56.370000 - train_loss: 2.458604 - test_acc: 66.550000 - test_loss: 1.045960
+
+Round 374
+train_acc: 61.638000 - train_loss: 2.306079 - test_acc: 70.850000 - test_loss: 0.965326
+
+Round 375
+train_acc: 54.966000 - train_loss: 2.509305 - test_acc: 67.040000 - test_loss: 1.050559
+
+Round 376
+train_acc: 62.220000 - train_loss: 2.218967 - test_acc: 73.610000 - test_loss: 0.811376
+
+Round 377
+train_acc: 58.964000 - train_loss: 2.391172 - test_acc: 70.090000 - test_loss: 0.944437
+
+Round 378
+train_acc: 51.218000 - train_loss: 2.686854 - test_acc: 61.350000 - test_loss: 1.294857
+
+Round 379
+train_acc: 55.608000 - train_loss: 2.463557 - test_acc: 64.660000 - test_loss: 1.130505
+
+Round 380
+train_acc: 54.908000 - train_loss: 2.487604 - test_acc: 65.320000 - test_loss: 1.139966
+
+Round 381
+train_acc: 53.996000 - train_loss: 2.605115 - test_acc: 68.470000 - test_loss: 1.013428
+
+Round 382
+train_acc: 58.080000 - train_loss: 2.436356 - test_acc: 68.940000 - test_loss: 0.996429
+
+Round 383
+train_acc: 58.612000 - train_loss: 2.357321 - test_acc: 69.690000 - test_loss: 0.939681
+
+Round 384
+train_acc: 55.406000 - train_loss: 2.461058 - test_acc: 68.710000 - test_loss: 0.958466
+
+Round 385
+train_acc: 56.220000 - train_loss: 2.453266 - test_acc: 65.410000 - test_loss: 1.158127
+
+Round 386
+train_acc: 47.370000 - train_loss: 2.877830 - test_acc: 61.790000 - test_loss: 1.230969
+
+Round 387
+train_acc: 54.692000 - train_loss: 2.515837 - test_acc: 64.190000 - test_loss: 1.158076
+
+Round 388
+train_acc: 56.386000 - train_loss: 2.452407 - test_acc: 70.920000 - test_loss: 0.915604
+
+Round 389
+train_acc: 56.406000 - train_loss: 2.481710 - test_acc: 70.820000 - test_loss: 0.924994
+
+Round 390
+train_acc: 59.140000 - train_loss: 2.391045 - test_acc: 71.710000 - test_loss: 0.882833
+
+Round 391
+train_acc: 60.026000 - train_loss: 2.347726 - test_acc: 71.600000 - test_loss: 0.856106
+
+Round 392
+train_acc: 53.964000 - train_loss: 2.662254 - test_acc: 63.540000 - test_loss: 1.226561
+
+Round 393
+train_acc: 56.052000 - train_loss: 2.516662 - test_acc: 67.960000 - test_loss: 1.006880
+
+Round 394
+train_acc: 51.312000 - train_loss: 2.791163 - test_acc: 63.690000 - test_loss: 1.177582
+
+Round 395
+train_acc: 55.976000 - train_loss: 2.559464 - test_acc: 69.130000 - test_loss: 0.981734
+
+Round 396
+train_acc: 60.548000 - train_loss: 2.354211 - test_acc: 71.890000 - test_loss: 0.902589
+
+Round 397
+train_acc: 53.298000 - train_loss: 2.684425 - test_acc: 64.610000 - test_loss: 1.169914
+
+Round 398
+train_acc: 57.882000 - train_loss: 2.435289 - test_acc: 68.260000 - test_loss: 1.047832
+
+Round 399
+train_acc: 61.744000 - train_loss: 2.245003 - test_acc: 73.870000 - test_loss: 0.793461
+
+Round 400
+train_acc: 58.458000 - train_loss: 2.370456 - test_acc: 68.800000 - test_loss: 0.984660
+
+Round 401
+train_acc: 60.978000 - train_loss: 2.293799 - test_acc: 72.870000 - test_loss: 0.844297
+
+Round 402
+train_acc: 60.824000 - train_loss: 2.256844 - test_acc: 73.780000 - test_loss: 0.817535
+
+Round 403
+train_acc: 62.180000 - train_loss: 2.241389 - test_acc: 73.160000 - test_loss: 0.838071
+
+Round 404
+train_acc: 59.134000 - train_loss: 2.343649 - test_acc: 70.500000 - test_loss: 0.891353
+
+Round 405
+train_acc: 60.490000 - train_loss: 2.330503 - test_acc: 71.850000 - test_loss: 0.892694
+
+Round 406
+train_acc: 54.868000 - train_loss: 2.566302 - test_acc: 61.940000 - test_loss: 1.306014
+
+Round 407
+train_acc: 57.724000 - train_loss: 2.458763 - test_acc: 70.310000 - test_loss: 0.944625
+
+Round 408
+train_acc: 57.074000 - train_loss: 2.452723 - test_acc: 66.020000 - test_loss: 1.075839
+
+Round 409
+train_acc: 58.836000 - train_loss: 2.386393 - test_acc: 65.190000 - test_loss: 1.180090
+
+Round 410
+train_acc: 60.458000 - train_loss: 2.296468 - test_acc: 73.510000 - test_loss: 0.805475
+
+Round 411
+train_acc: 56.924000 - train_loss: 2.488173 - test_acc: 68.880000 - test_loss: 1.039269
+
+Round 412
+train_acc: 60.804000 - train_loss: 2.257198 - test_acc: 72.320000 - test_loss: 0.865624
+
+Round 413
+train_acc: 61.906000 - train_loss: 2.243593 - test_acc: 74.170000 - test_loss: 0.822305
+
+Round 414
+train_acc: 56.222000 - train_loss: 2.478348 - test_acc: 64.560000 - test_loss: 1.166217
+
+Round 415
+train_acc: 60.942000 - train_loss: 2.277818 - test_acc: 72.820000 - test_loss: 0.842424
+
+Round 416
+train_acc: 61.116000 - train_loss: 2.271698 - test_acc: 73.200000 - test_loss: 0.836972
+
+Round 417
+train_acc: 57.134000 - train_loss: 2.465492 - test_acc: 66.320000 - test_loss: 1.090449
+
+Round 418
+train_acc: 58.320000 - train_loss: 2.437205 - test_acc: 69.530000 - test_loss: 0.982181
+
+Round 419
+train_acc: 58.150000 - train_loss: 2.438336 - test_acc: 70.770000 - test_loss: 0.933299
+
+Round 420
+train_acc: 57.892000 - train_loss: 2.445459 - test_acc: 69.390000 - test_loss: 0.993623
+
+Round 421
+train_acc: 55.814000 - train_loss: 2.555794 - test_acc: 65.480000 - test_loss: 1.178824
+
+Round 422
+train_acc: 55.862000 - train_loss: 2.524653 - test_acc: 70.560000 - test_loss: 0.926520
+
+Round 423
+train_acc: 63.656000 - train_loss: 2.175652 - test_acc: 73.940000 - test_loss: 0.825269
+
+Round 424
+train_acc: 58.982000 - train_loss: 2.365699 - test_acc: 73.260000 - test_loss: 0.831840
+
+Round 425
+train_acc: 60.286000 - train_loss: 2.300066 - test_acc: 69.370000 - test_loss: 0.955762
+
+Round 426
+train_acc: 61.458000 - train_loss: 2.272175 - test_acc: 74.750000 - test_loss: 0.745462
+
+Round 427
+train_acc: 52.066000 - train_loss: 2.751623 - test_acc: 67.770000 - test_loss: 1.051319
+
+Round 428
+train_acc: 59.882000 - train_loss: 2.446553 - test_acc: 72.030000 - test_loss: 0.935936
+
+Round 429
+train_acc: 56.068000 - train_loss: 2.638353 - test_acc: 66.320000 - test_loss: 1.226134
+
+Round 430
+train_acc: 59.894000 - train_loss: 2.370452 - test_acc: 71.530000 - test_loss: 0.930046
+
+Round 431
+train_acc: 55.958000 - train_loss: 2.603022 - test_acc: 68.440000 - test_loss: 1.019319
+
+Round 432
+train_acc: 59.068000 - train_loss: 2.439634 - test_acc: 72.160000 - test_loss: 0.891917
+
+Round 433
+train_acc: 58.472000 - train_loss: 2.474133 - test_acc: 70.650000 - test_loss: 0.994669
+
+Round 434
+train_acc: 61.474000 - train_loss: 2.302957 - test_acc: 70.680000 - test_loss: 0.987514
+
+Round 435
+train_acc: 59.330000 - train_loss: 2.377481 - test_acc: 68.870000 - test_loss: 1.004304
+
+Round 436
+train_acc: 62.582000 - train_loss: 2.257321 - test_acc: 72.880000 - test_loss: 0.838859
+
+Round 437
+train_acc: 59.094000 - train_loss: 2.403335 - test_acc: 71.790000 - test_loss: 0.876471
+
+Round 438
+train_acc: 57.850000 - train_loss: 2.434402 - test_acc: 71.270000 - test_loss: 0.919089
+
+Round 439
+train_acc: 61.212000 - train_loss: 2.342846 - test_acc: 72.060000 - test_loss: 0.881790
+
+Round 440
+train_acc: 59.656000 - train_loss: 2.412721 - test_acc: 70.910000 - test_loss: 0.937993
+
+Round 441
+train_acc: 59.442000 - train_loss: 2.385459 - test_acc: 74.190000 - test_loss: 0.812717
+
+Round 442
+train_acc: 60.124000 - train_loss: 2.402657 - test_acc: 72.910000 - test_loss: 0.829348
+
+Round 443
+train_acc: 62.972000 - train_loss: 2.276454 - test_acc: 74.090000 - test_loss: 0.806208
+
+Round 444
+train_acc: 58.372000 - train_loss: 2.486608 - test_acc: 70.090000 - test_loss: 0.925166
+
+Round 445
+train_acc: 57.110000 - train_loss: 2.525276 - test_acc: 70.260000 - test_loss: 0.915930
+
+Round 446
+train_acc: 57.286000 - train_loss: 2.536100 - test_acc: 70.230000 - test_loss: 0.950083
+
+Round 447
+train_acc: 59.938000 - train_loss: 2.371549 - test_acc: 69.620000 - test_loss: 0.968504
+
+Round 448
+train_acc: 50.474000 - train_loss: 2.953079 - test_acc: 62.910000 - test_loss: 1.409474
+
+Round 449
+train_acc: 57.862000 - train_loss: 2.453653 - test_acc: 68.760000 - test_loss: 0.984187
+
+Round 450
+train_acc: 59.630000 - train_loss: 2.352765 - test_acc: 72.260000 - test_loss: 0.850007
+
+Round 451
+train_acc: 60.978000 - train_loss: 2.310361 - test_acc: 73.170000 - test_loss: 0.830414
+
+Round 452
+train_acc: 59.186000 - train_loss: 2.418815 - test_acc: 73.070000 - test_loss: 0.845300
+
+Round 453
+train_acc: 58.746000 - train_loss: 2.409865 - test_acc: 71.690000 - test_loss: 0.872611
+
+Round 454
+train_acc: 56.034000 - train_loss: 2.571278 - test_acc: 70.270000 - test_loss: 1.003792
+
+Round 455
+train_acc: 53.910000 - train_loss: 2.493664 - test_acc: 60.680000 - test_loss: 1.353458
+
+Round 456
+train_acc: 54.118000 - train_loss: 2.702926 - test_acc: 63.630000 - test_loss: 1.358744
+
+Round 457
+train_acc: 59.640000 - train_loss: 2.441680 - test_acc: 70.540000 - test_loss: 1.023952
+
+Round 458
+train_acc: 59.430000 - train_loss: 2.378492 - test_acc: 70.200000 - test_loss: 0.986864
+
+Round 459
+train_acc: 54.312000 - train_loss: 2.686897 - test_acc: 65.500000 - test_loss: 1.203147
+
+Round 460
+train_acc: 62.832000 - train_loss: 2.242617 - test_acc: 73.880000 - test_loss: 0.830940
+
+Round 461
+train_acc: 60.756000 - train_loss: 2.336314 - test_acc: 72.560000 - test_loss: 0.871834
+
+Round 462
+train_acc: 56.368000 - train_loss: 2.570080 - test_acc: 68.760000 - test_loss: 1.059334
+
+Round 463
+train_acc: 59.388000 - train_loss: 2.279139 - test_acc: 70.220000 - test_loss: 0.947673
+
+Round 464
+train_acc: 55.260000 - train_loss: 2.578524 - test_acc: 66.790000 - test_loss: 1.162785
+
+Round 465
+train_acc: 60.320000 - train_loss: 2.319665 - test_acc: 69.980000 - test_loss: 1.001973
+
+Round 466
+train_acc: 61.022000 - train_loss: 2.314028 - test_acc: 72.000000 - test_loss: 0.866042
+
+Round 467
+train_acc: 56.076000 - train_loss: 2.513924 - test_acc: 65.490000 - test_loss: 1.110124
+
+Round 468
+train_acc: 58.034000 - train_loss: 2.417422 - test_acc: 69.380000 - test_loss: 0.951655
+
+Round 469
+train_acc: 59.892000 - train_loss: 2.389279 - test_acc: 69.160000 - test_loss: 0.984854
+
+Round 470
+train_acc: 59.084000 - train_loss: 2.438020 - test_acc: 70.370000 - test_loss: 0.974835
+
+Round 471
+train_acc: 62.298000 - train_loss: 2.244715 - test_acc: 71.870000 - test_loss: 0.897280
+
+Round 472
+train_acc: 54.364000 - train_loss: 2.601583 - test_acc: 64.380000 - test_loss: 1.171836
+
+Round 473
+train_acc: 51.704000 - train_loss: 2.911717 - test_acc: 63.240000 - test_loss: 1.403761
+
+Round 474
+train_acc: 53.620000 - train_loss: 2.672152 - test_acc: 65.760000 - test_loss: 1.132075
+
+Round 475
+train_acc: 62.414000 - train_loss: 2.294872 - test_acc: 75.380000 - test_loss: 0.744566
+
+Round 476
+train_acc: 63.558000 - train_loss: 2.212858 - test_acc: 74.290000 - test_loss: 0.787886
+
+Round 477
+train_acc: 55.598000 - train_loss: 2.542401 - test_acc: 67.060000 - test_loss: 1.103043
+
+Round 478
+train_acc: 59.870000 - train_loss: 2.415565 - test_acc: 71.570000 - test_loss: 0.961417
+
+Round 479
+train_acc: 63.582000 - train_loss: 2.266416 - test_acc: 74.110000 - test_loss: 0.821453
+
+Round 480
+train_acc: 56.804000 - train_loss: 2.509810 - test_acc: 71.850000 - test_loss: 0.884263
+
+Round 481
+train_acc: 59.826000 - train_loss: 2.427530 - test_acc: 70.990000 - test_loss: 0.965941
+
+Round 482
+train_acc: 52.964000 - train_loss: 2.787071 - test_acc: 67.140000 - test_loss: 1.161199
+
+Round 483
+train_acc: 61.006000 - train_loss: 2.324097 - test_acc: 72.510000 - test_loss: 0.868405
+
+Round 484
+train_acc: 60.608000 - train_loss: 2.375917 - test_acc: 68.950000 - test_loss: 1.042977
+
+Round 485
+train_acc: 63.140000 - train_loss: 2.250003 - test_acc: 75.860000 - test_loss: 0.723901
+
+Round 486
+train_acc: 62.314000 - train_loss: 2.324566 - test_acc: 72.330000 - test_loss: 0.893703
+
+Round 487
+train_acc: 58.272000 - train_loss: 2.461611 - test_acc: 66.940000 - test_loss: 1.134273
+
+Round 488
+train_acc: 55.164000 - train_loss: 2.669946 - test_acc: 65.610000 - test_loss: 1.233811
+
+Round 489
+train_acc: 57.684000 - train_loss: 2.482162 - test_acc: 68.660000 - test_loss: 0.973309
+
+Round 490
+train_acc: 59.332000 - train_loss: 2.436480 - test_acc: 70.880000 - test_loss: 0.908201
+
+Round 491
+train_acc: 60.020000 - train_loss: 2.489308 - test_acc: 70.480000 - test_loss: 1.045465
+
+Round 492
+train_acc: 57.472000 - train_loss: 2.542138 - test_acc: 71.470000 - test_loss: 0.876861
+
+Round 493
+train_acc: 58.436000 - train_loss: 2.510210 - test_acc: 70.610000 - test_loss: 0.941759
+
+Round 494
+train_acc: 60.114000 - train_loss: 2.404381 - test_acc: 69.570000 - test_loss: 0.962309
+
+Round 495
+train_acc: 53.252000 - train_loss: 2.705133 - test_acc: 65.670000 - test_loss: 1.184663
+
+Round 496
+train_acc: 56.990000 - train_loss: 2.562711 - test_acc: 66.530000 - test_loss: 1.131942
+
+Round 497
+train_acc: 58.370000 - train_loss: 2.509657 - test_acc: 68.190000 - test_loss: 1.077043
+
+Round 498
+train_acc: 49.188000 - train_loss: 2.695177 - test_acc: 59.220000 - test_loss: 1.434609
+
+Round 499
+train_acc: 53.696000 - train_loss: 2.666565 - test_acc: 64.140000 - test_loss: 1.278509
+
